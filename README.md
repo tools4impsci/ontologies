@@ -1,4 +1,3 @@
-# ontologies
 # Ontologies
 
 Welcome to the Ontologies app! This is a note-taking tool that works like a standard bulleted list, but automatically builds a visual, interactive mind map of your ideas as you type.
